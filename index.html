@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; font-src data:; script-src 'sha256-YsCdo3nkPIkt1O1THyvp6so24LLisIDpAgLd00lz+Z4='; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; font-src data:; script-src 'sha256-MP+Uuzd6CZq1fyqy7eCbVTVtCy3iZvNKUVAqupWl1Q0='; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1000'%3E%3Cstyle%3E.a{fill:%231f4e5f}.b{fill:%23fff}@media(prefers-color-scheme:dark){.a{fill:%23fff}.b{fill:%231f4e5f}}%3C/style%3E%3Ccircle class='a' cx='500' cy='500' r='500'/%3E%3Cpath class='b' transform='translate(500 500) scale(1.28) translate(-500 -507)' d='M329 771C353 759 368 724 396 621C419 534 453 397 457 368C458 361 459 354 460 353C460 352 558 351 560 353C561 354 561 354 541 450C520 543 512 582 510 596C495 681 501 724 532 755C549 771 564 777 582 774C598 772 606 762 613 737C625 696 617 662 585 621C571 602 568 598 567 587C565 571 566 570 591 451C596 428 603 397 606 382C609 368 611 356 612 355C612 353 613 353 622 353C699 353 754 329 764 290C771 267 763 247 748 243C738 240 734 240 715 248C671 265 672 265 534 265C429 265 414 265 392 268C320 278 251 327 236 379C231 398 235 422 244 431C258 443 264 439 286 409C312 372 336 358 384 354C394 353 415 353 415 353C415 354 403 403 393 442C369 539 353 595 342 616C338 625 313 662 297 684C283 703 279 711 276 723C273 734 274 748 277 755C285 773 309 780 329 771z'/%3E%3C/svg%3E">
 <title>Papoutsakis</title>
@@ -26,6 +26,14 @@ h1,h2,h3{font-weight:700;line-height:1.05;letter-spacing:-.015em}
 a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script>{
+// Sonnenauf- und -untergang je Monat (Ortszeit Rheinfelden, gerundet)
+const auf=[8.2,7.5,6.8,6.8,5.9,5.5,5.8,6.4,7.1,7.8,7.5,8.1],unter=[17,17.9,18.9,20.2,20.9,21.4,21.3,20.6,19.6,18.5,16.9,16.6];
+const uhr=()=>{const d=new Date(),h=d.getHours(),t=h+d.getMinutes()/60,m=d.getMonth(),g=document.getElementById('gruss');
+document.documentElement.dataset.theme=t>=auf[m]&&t<unter[m]?'light':'dark';
+if(g)g.textContent=h>=5&&h<12?'Καλημέρα.':h>=17||h<5?'Καλησπέρα.':'Καλώς ήρθες.'};
+uhr();addEventListener('DOMContentLoaded',uhr);setInterval(uhr,60000);
+}</script>
 </head>
 <body>
 <style>
@@ -115,9 +123,5 @@ footer a{color:inherit;text-underline-offset:4px;padding:10px 0;margin:-10px 0}
 footer div{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
 </style>
 <footer><div><span>Papoutsakis</span><span>Diese Seite setzt keine Cookies und zählt keine Besucher.</span><a href="https://www.office.com/" rel="noopener noreferrer">Anmelden</a></div><details><summary>Datenschutz</summary><p>Diese Seite ist ein rein privates Angebot. Sie verwendet keine Cookies, keine Besucherzählung und keine Formulare und lädt nichts von anderen Anbietern nach. Gehostet wird sie bei GitHub Pages (GitHub, Inc., USA). GitHub speichert beim Aufruf die IP-Adresse der Besucher aus Sicherheitsgründen. Näheres steht in der <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p></details></footer>
-<script>{
-const h=new Date().getHours(),g=document.getElementById('gruss');
-g.textContent=h>=5&&h<12?'Καλημέρα.':h>=17||h<5?'Καλησπέρα.':'Καλώς ήρθες.';
-}</script>
 </body>
 </html>

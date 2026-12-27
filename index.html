@@ -31,9 +31,11 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 <style>
 body{display:flex;flex-direction:column;min-height:100svh}
 header{position:relative;flex:1 0 auto;min-height:560px;overflow:hidden;background:var(--sky2)}
-header svg{position:absolute;inset:0;width:100%;height:100%}
+header>svg{position:absolute;inset:0;width:100%;height:100%}
 .hi{position:relative;padding:clamp(32px,8vh,88px) max(5vw,20px) 0;max-width:1400px}
-.hi h1{font-size:clamp(52px,10vw,150px)}
+.hi h1{display:flex;align-items:center;gap:.2em;font-size:clamp(34px,11.5vw,150px)}
+.logo{flex:none;width:.92em;height:.92em}
+.logo circle{fill:light-dark(#1f4e5f,#fff)}.logo path{fill:light-dark(#fff,#1f4e5f)}
 .hi p{margin-top:18px;font-size:clamp(18px,1.6vw,22px);max-width:26em}
 .boat{animation:bob 6s ease-in-out infinite alternate;transform-origin:980px 640px}
 @keyframes bob{from{transform:translateY(-3px) rotate(-1.2deg)}to{transform:translateY(4px) rotate(1.2deg)}}
@@ -99,7 +101,7 @@ header svg{position:absolute;inset:0;width:100%;height:100%}
 <use href="#shoe" x="1196" y="728" width="150" height="97.500"/>
 </svg>
 <div class="hi">
-<h1>Papoutsakis</h1>
+<h1><svg class="logo" viewBox="0 0 1000 1000" aria-hidden="true"><circle cx="500" cy="500" r="492"/><path d="M329 771C353 759 368 724 396 621C419 534 453 397 457 368C458 361 459 354 460 353C460 352 558 351 560 353C561 354 561 354 541 450C520 543 512 582 510 596C495 681 501 724 532 755C549 771 564 777 582 774C598 772 606 762 613 737C625 696 617 662 585 621C571 602 568 598 567 587C565 571 566 570 591 451C596 428 603 397 606 382C609 368 611 356 612 355C612 353 613 353 622 353C699 353 754 329 764 290C771 267 763 247 748 243C738 240 734 240 715 248C671 265 672 265 534 265C429 265 414 265 392 268C320 278 251 327 236 379C231 398 235 422 244 431C258 443 264 439 286 409C312 372 336 358 384 354C394 353 415 353 415 353C415 354 403 403 393 442C369 539 353 595 342 616C338 625 313 662 297 684C283 703 279 711 276 723C273 734 274 748 277 755C285 773 309 780 329 771z"/></svg>Papoutsakis</h1>
 <p><span id="gruss" lang="el">Καλώς ήρθες.</span> Schön, dass du vorbeischaust.</p>
 </div>
 </header>

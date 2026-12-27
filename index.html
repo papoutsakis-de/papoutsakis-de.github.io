@@ -45,8 +45,13 @@ header>svg{position:absolute;inset:0;width:100%;height:100%}
 .logo{flex:none;width:.92em;height:.92em}
 .logo circle{fill:light-dark(#1f4e5f,#fff)}.logo path{fill:light-dark(#fff,#1f4e5f)}
 .hi p{margin-top:18px;font-size:clamp(18px,1.6vw,22px);max-width:26em}
-.boat{animation:bob 6s ease-in-out infinite alternate;transform-origin:980px 640px}
-@keyframes bob{from{transform:translateY(-3px) rotate(-1.2deg)}to{transform:translateY(4px) rotate(1.2deg)}}
+.boat{animation:bob 5s ease-in-out infinite alternate;transform-origin:980px 670px}
+.fahrt{animation:fahrt 38s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(-6px) rotate(-2.4deg)}to{transform:translateY(7px) rotate(2.4deg)}}
+@keyframes fahrt{from{transform:translateX(20px)}to{transform:translateX(-90px)}}
+/* Weniger Bewegung gewünscht: nur sanftes Schaukeln auf der Stelle */
+@media(prefers-reduced-motion:reduce){header .boat{animation:sanft 7s ease-in-out infinite alternate!important}}
+@keyframes sanft{from{transform:translateY(-4px) rotate(-1.6deg)}to{transform:translateY(4px) rotate(1.6deg)}}
 .stars{opacity:0}
 :root[data-theme=dark] .stars{opacity:1}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stars{opacity:1}}
@@ -76,7 +81,7 @@ header>svg{position:absolute;inset:0;width:100%;height:100%}
 <path fill="url(#m)" d="M0 576h1600v324H0z"/>
 <g fill="var(--orb)" opacity=".55" transform="translate(440)"><rect x="640" y="586" width="120" height="5" rx="2.500"/><rect x="664" y="604" width="86" height="5" rx="2.500"/><rect x="622" y="626" width="140" height="6" rx="3"/><rect x="676" y="652" width="76" height="6" rx="3"/><rect x="600" y="684" width="170" height="7" rx="3.500"/><rect x="660" y="722" width="100" height="7" rx="3.500"/></g>
 <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".28"><path d="M80 660q20-10 40 0t40 0M300 730q24-12 48 0t48 0M160 810q28-14 56 0t56 0M480 640q18-9 36 0t36 0M860 780q28-14 56 0t56 0M520 830q28-14 56 0t56 0M1090 700q22-11 44 0t44 0"/></g>
-<g class="boat">
+<g class="fahrt"><g class="boat">
 <path fill="var(--sea2)" opacity=".5" d="M868 690q110 22 226 0-40 30-114 30t-112-30z"/>
 <path fill="#fff" d="M850 634q130 26 262-10-14 74-66 74H912q-46 0-62-64z"/>
 <path fill="var(--red)" d="M862 664q120 16 238-6-20 40-54 40H912q-34 0-50-34z"/>
@@ -84,7 +89,7 @@ header>svg{position:absolute;inset:0;width:100%;height:100%}
 <path fill="#f4c95d" d="M930 590h70v52q-36 4-70 1z"/><path fill="#d9a83a" d="M978 590h22v52l-22 2z"/><path fill="var(--blue2)" d="M940 602h26v20h-26z"/><path fill="#fff" d="M922 580h86v12h-86z"/>
 <path d="M1034 640V520M1034 526l66 100M1034 526L870 636" stroke="#5a3a22" stroke-width="4" fill="none"/>
 <path fill="var(--red)" d="M1036 520l34 9-34 10z"/>
-</g>
+</g></g>
 <path fill="var(--shade)" d="M1452 420h148v480h-148z"/>
 <path fill="var(--wall)" d="M1440 408h96v492h-96z"/>
 <path fill="url(#d)" d="M1436 408q0-96 92-96t92 96z"/>

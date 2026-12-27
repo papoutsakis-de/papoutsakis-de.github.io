@@ -29,7 +29,8 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 </head>
 <body>
 <style>
-header{position:relative;height:clamp(620px,100svh,920px);overflow:hidden;background:var(--sky2)}
+body{display:flex;flex-direction:column;min-height:100svh}
+header{position:relative;flex:1 0 auto;min-height:560px;overflow:hidden;background:var(--sky2)}
 header svg{position:absolute;inset:0;width:100%;height:100%}
 .hi{position:relative;padding:clamp(32px,8vh,88px) max(5vw,20px) 0;max-width:1400px}
 .hi h1{font-size:clamp(52px,10vw,150px)}
@@ -103,36 +104,14 @@ header svg{position:absolute;inset:0;width:100%;height:100%}
 </div>
 </header>
 <style>
-main{color:#fff}
-figure{position:relative;margin:0;overflow:hidden}
-figure img{display:block;width:100%;object-fit:cover}
-.big{height:clamp(460px,58vw,860px)}
-.big img{height:100%}
-.big figcaption{position:absolute;inset:0 0 auto;padding:clamp(28px,4.500vw,72px) max(5vw,20px);color:#06294d}
-main h2{font-size:clamp(44px,7.500vw,112px)}
-.t{padding:clamp(36px,5vw,72px) max(5vw,20px);font-size:clamp(18px,1.700vw,24px);line-height:1.5}
-.t p{max-width:36em;text-wrap:pretty}
-.pan{margin-top:10px}
-.pan img{height:clamp(190px,17vw,300px);object-position:45% 50%}
 footer{background:light-dark(#fff,#06142f);color:var(--ink);padding:26px max(5vw,20px);font-size:15px}
-footer details{max-width:1240px;margin:14px auto 0}
+footer details{margin:10px 0 0}
 footer summary{cursor:pointer;width:max-content;padding:8px 0}
 footer details p{max-width:44em;padding:6px 0 10px}
 footer p a{padding:0;margin:0}
 footer a{color:inherit;text-underline-offset:4px;padding:10px 0;margin:-10px 0}
-footer div{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+footer div{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
 </style>
-<main>
-<section>
-<figure class="big"><img src="elafonisi-2400.jpg" srcset="elafonisi-1100.jpg 1100w, elafonisi-2400.jpg 2400w" sizes="max(100vw, 1000px)" alt="Türkisfarbene Lagune, heller Sand und eine felsige Insel im Meer"><figcaption><h2>Elafonisi</h2></figcaption></figure>
-<figure class="pan"><img src="panorama-2400.jpg" srcset="panorama-1100.jpg 1100w, panorama-2400.jpg 2400w" sizes="max(100vw, 1500px)" alt="Panorama der Lagune von Elafonisi mit Sandbank und Insel"></figure>
-<div class="t"><p>Ein zauberhafter Ort ganz im Südwesten von Kreta. Manche nennen ihn die Malediven Griechenlands.</p></div>
-</section>
-<section>
-<figure class="big rh"><img src="rheinfelden-2400.jpg" srcset="rheinfelden-1100.jpg 1100w, rheinfelden-2400.jpg 2400w" sizes="max(100vw, 1000px)" alt="Blick über eine Wiese und den Rhein auf die Altstadt am anderen Ufer" style="object-position:58% 50%"><figcaption><h2>Rheinfelden</h2></figcaption></figure>
-<div class="t"><p>Unsere Heimatstadt am Rhein. Hier in Baden steht man am Ufer, gegenüber liegt die Altstadt in der Schweiz.</p></div>
-</section>
-</main>
 <footer><div><span>Papoutsakis</span><span>Diese Seite setzt keine Cookies und zählt keine Besucher.</span><a href="https://www.office.com/" rel="noopener noreferrer">Anmelden</a></div><details><summary>Datenschutz</summary><p>Diese Seite ist ein rein privates Angebot. Sie verwendet keine Cookies, keine Besucherzählung und keine Formulare und lädt nichts von anderen Anbietern nach. Gehostet wird sie bei GitHub Pages (GitHub, Inc., USA). GitHub speichert beim Aufruf die IP-Adresse der Besucher aus Sicherheitsgründen. Näheres steht in der <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p></details></footer>
 <script>{
 const h=new Date().getHours(),g=document.getElementById('gruss');
